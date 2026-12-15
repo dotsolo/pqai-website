@@ -1,10 +1,10 @@
 /* Fonts, logo and base tokens follow miden.xyz. Section accents are this site's own. */
 @font-face{font-family:Seasonmix;src:url(fonts/SeasonMix-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"Miden Sans";src:url(fonts/MidenSans-Medium.woff2) format("woff2");font-weight:500 600;font-display:swap}
+@font-face{font-family:"Blot Sans";src:url(fonts/BlotSans-Medium.woff2) format("woff2");font-weight:500 600;font-display:swap}
 @font-face{font-family:"Soehne Buch";src:url(fonts/soehne-buch.woff2) format("woff2");font-weight:400;font-display:swap}
 
 :root{color-scheme:light;--ink:#2e2b27;--mute:#5c5c5c;--line:#e3dccf;--or:#c4521c;--paper:#f7f2ec;--soft:#f9f9f9;--warm:#dfd8d3;--a:#d9551b;--b:#f3c9a0;
---title:"Miden Sans",Arial,sans-serif;--text:"Soehne Buch",Arial,sans-serif}
+--title:"Blot Sans",Arial,sans-serif;--text:"Soehne Buch",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--ink);font:18px/1.6 var(--text);overflow-x:clip}
